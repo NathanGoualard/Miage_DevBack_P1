@@ -10,7 +10,11 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UnitTests", "UnitTests", "{
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversiteDomain", "UniversiteDomain\UniversiteDomain.csproj", "{E5A0BB1F-8DD3-4F47-95B1-DC437D295EB2}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EtudiantUnitTests", "EtudiantUnitTests\EtudiantUnitTests.csproj", "{4A47ED16-47F6-4903-B6D6-1B0217CB5A34}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversiteDomainUnitTests", "UniversiteDomainUnitTests\UniversiteDomainUnitTests.csproj", "{4A47ED16-47F6-4903-B6D6-1B0217CB5A34}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversiteEFDataProvider", "UniversiteEFDataProvider\UniversiteEFDataProvider.csproj", "{DECB4FBA-EAF8-4D13-A171-966868D41A15}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversiteRestApi", "UniversiteRestApi\UniversiteRestApi.csproj", "{32408409-0037-473F-B770-08CA3E755443}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -30,5 +34,13 @@ Global
 		{4A47ED16-47F6-4903-B6D6-1B0217CB5A34}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4A47ED16-47F6-4903-B6D6-1B0217CB5A34}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4A47ED16-47F6-4903-B6D6-1B0217CB5A34}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DECB4FBA-EAF8-4D13-A171-966868D41A15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DECB4FBA-EAF8-4D13-A171-966868D41A15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DECB4FBA-EAF8-4D13-A171-966868D41A15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DECB4FBA-EAF8-4D13-A171-966868D41A15}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32408409-0037-473F-B770-08CA3E755443}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32408409-0037-473F-B770-08CA3E755443}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32408409-0037-473F-B770-08CA3E755443}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32408409-0037-473F-B770-08CA3E755443}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
